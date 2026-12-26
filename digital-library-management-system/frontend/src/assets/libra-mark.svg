@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="LIBRA Logo">
+  <rect width="40" height="40" rx="10" fill="#0F766E" fill-opacity="0.35" stroke="#DDF4EE" stroke-opacity="0.3"/>
+  <path d="M20 9.5V27.5M12.5 27.5H27.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 14.5H28" stroke="#DDF4EE" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M12 14.5L9.5 20.5H14.5L12 14.5ZM28 14.5L25.5 20.5H30.5L28 14.5Z" fill="#DDF4EE" fill-opacity="0.85"/>
+  <path d="M9.5 20.5C9.5 22.1 10.6 23 12 23C13.4 23 14.5 22.1 14.5 20.5M25.5 20.5C25.5 22.1 26.6 23 28 23C29.4 23 30.5 22.1 30.5 20.5" stroke="#E9B44C" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M13 30.5H27" stroke="#E9B44C" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,176 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+:root {
+  --libra-font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --libra-radius-sm: 6px;
+  --libra-radius-md: 8px;
+  --libra-radius-lg: 12px;
+  --libra-radius-xl: 14px;
+}
+
+html,
+body,
+.v-application {
+  font-family: var(--libra-font-family) !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.font-weight-semibold {
+  font-weight: 600 !important;
+}
+
+.libra-card {
+  border: 1px solid rgb(var(--v-theme-outline));
+  border-radius: var(--libra-radius-xl);
+  background-color: rgb(var(--v-theme-surface));
+}
+
+.libra-book-card {
+  border: 1px solid rgb(var(--v-theme-outline));
+  border-radius: var(--libra-radius-lg);
+  background-color: rgb(var(--v-theme-surface));
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+  cursor: pointer;
+}
+
+.libra-book-card:hover {
+  border-color: rgb(var(--v-theme-primary));
+  box-shadow: 0 6px 18px rgba(6, 78, 70, 0.08);
+  transform: translateY(-2px);
+}
+
+.libra-book-card--selected {
+  border-color: rgb(var(--v-theme-primary)) !important;
+  box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.22);
+}
+
+.libra-muted {
+  color: rgb(var(--v-theme-on-surface-muted));
+}
+
+.libra-kpi-grid-5 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.libra-kpi-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.libra-book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 16px;
+}
+
+.libra-cover-box {
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgb(var(--v-theme-outline));
+  background: rgb(var(--v-theme-primary-soft));
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 16px;
+  z-index: 2000;
+  padding: 10px 16px;
+  border-radius: var(--libra-radius-md);
+  background-color: rgb(var(--v-theme-primary));
+  color: rgb(var(--v-theme-on-primary));
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid rgb(var(--v-theme-primary));
+  outline-offset: 2px;
+}
+
+.libra-sidebar-chrome {
+  background-color: rgb(var(--v-theme-brand-chrome)) !important;
+  color: rgb(var(--v-theme-on-brand-chrome)) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Reference-inspired crisp active pill on deep teal sidebar */
+.libra-nav-active {
+  background-color: rgb(var(--v-theme-primary-soft)) !important;
+  color: rgb(var(--v-theme-on-primary-soft)) !important;
+  font-weight: 600 !important;
+}
+
+.libra-nav-active .v-icon,
+.libra-nav-active .v-list-item-title {
+  color: rgb(var(--v-theme-on-primary-soft)) !important;
+  opacity: 1 !important;
+}
+
+.libra-nav-item:not(.libra-nav-active) {
+  color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.libra-nav-item:not(.libra-nav-active):hover {
+  background-color: rgba(255, 255, 255, 0.09) !important;
+}
+
+.libra-main-container {
+  max-width: 1480px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.libra-touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print,
+  .v-navigation-drawer,
+  .v-app-bar {
+    display: none !important;
+  }
+  .v-main {
+    padding: 0 !important;
+  }
+  .libra-card {
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+  }
+}
